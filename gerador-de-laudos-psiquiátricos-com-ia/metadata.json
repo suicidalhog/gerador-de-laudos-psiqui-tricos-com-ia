@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Laudos Psiquiátricos com IA",
+  "description": "Um aplicativo para psiquiatras criarem laudos médicos em conformidade com as diretrizes do CFM. Oferece assistência de IA para redação e anonimização de textos, além da capacidade de anexar fotos e documentos para uma documentação completa.",
+  "requestFramePermissions": []
+}
